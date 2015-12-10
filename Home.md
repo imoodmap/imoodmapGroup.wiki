@@ -1,18 +1,21 @@
 # 小组成员
-- 数据库： @wwshen
-- UI设计： @zoejane
-- 前端: @Whalechen @zoejane
-- 后台： @xiaoyuer
-- 支持： @wp-lai
-- 观察员：@haruhi99
-- 展示: @imoodmap/imoodmap
+- @WhaleChen 组长 前端
+- @wwshen 数据库
+- @xiaoyuer 后台
+- @zoejane 前端
+- @wp-lai 支持
+- @haruhi99 观察员
+
 
 # 开发进度
 [任务分解](https://github.com/imoodmap/imoodmapGroup/wiki/%E4%BB%BB%E5%8A%A1%E5%88%86%E8%A7%A3)
 
-# 项目背景
-
 # 项目设计
+- [架构和原型设计](http://whalechen.sinaapp.com/imoodmap)
+- 基本逻辑是：
+    - 心情不佳的你无法继续编程，打开网页或者手机app，进入发现可以用一段音乐或者和智慧的人聊天来疏导情绪，
+    - 当情绪略有好转，可以通过研究自己当下状态 、回顾之前的心情记录和 帮助别人的记忆， 或者直接帮助其他学员来解决问题，进一步好转。
+    - 当心情好了之后，记录自己的情绪的梗和心流的状态作为备案，并积极参与到群体的互动和编程的任务完成中。
 
 # 学习文档
 [QPython学习资料与小Tips](https://github.com/imoodmap/imoodmapGroup/wiki/QPython%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%E4%B8%8E%E5%B0%8FTips)
