@@ -1,11 +1,18 @@
+# 小组成员
+- 数据库： @wwshen
+- UI设计： @zoejane
+- 前端: @Whalechen @zoejane
+- 后台： @xiaoyuer
+- 支持： @wp-lai
+- 观察员：@haruhi99
+- 展示: @imoodmap/imoodmap
+
 # 开发进度
 [任务分解](https://github.com/imoodmap/imoodmapGroup/wiki/%E4%BB%BB%E5%8A%A1%E5%88%86%E8%A7%A3)
 
 # 项目背景
 
 # 项目设计
-
-# 项目成员
 
 # 学习文档
 [QPython学习资料与小Tips](https://github.com/imoodmap/imoodmapGroup/wiki/QPython%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%E4%B8%8E%E5%B0%8FTips)
