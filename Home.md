@@ -17,3 +17,5 @@
 [Bottle资料](https://github.com/imoodmap/imoodmapGroup/wiki/Bottle%E8%B5%84%E6%96%99)
 
 [数据库资料](https://github.com/imoodmap/imoodmapGroup/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E8%B5%84%E6%96%99)
+
+[UI设计资料](https://github.com/imoodmap/imoodmapGroup/wiki/UI%E8%AE%BE%E8%AE%A1%E8%B5%84%E6%96%99)
