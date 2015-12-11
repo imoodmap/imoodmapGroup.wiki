@@ -1,4 +1,4 @@
-# 使用Github进行团队协作教程 via 晨曲
+# 使用Github进行团队协作教程 to all
 
 ## 使用Github进行团队协作
 
@@ -18,3 +18,7 @@ git push origin develop
 原来github也有“ flow”！！这个要好好学习~
 
 [github flow](http://book.haoduoshipin.com/gitbeijing/github_flow.html)
+
+删除远程分支：
+git push origin --delete <branchName>
+eg： git push origin --delet wws # 删除名为wws的分支
