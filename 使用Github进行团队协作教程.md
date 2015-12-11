@@ -26,5 +26,5 @@ git push origin --delete <branchName>
 
 eg： 
 ```
-git push origin --delet wws # 删除名为wws的分支
+git push origin --delete wws # 删除名为wws的分支
 ```
