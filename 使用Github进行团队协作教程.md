@@ -4,6 +4,7 @@
 
 [教程1](http://xiaocong.github.io/blog/2013/03/20/team-collaboration-with-github/)
 [Git分支管理策略](http://www.ruanyifeng.com/blog/2012/07/git.html)
+[Git远程操作](http://www.ruanyifeng.com/blog/2014/06/git_remote.html)
 
 ### 使用git branch 
 ```
@@ -28,3 +29,14 @@ eg：
 ```
 git push origin --delete wws # 删除名为wws的分支
 ```
+使用fetch 而不是pull 
+http://www.yiibai.com/git/git_fetch.html
+```
+git fetch origin master
+```
+有助于 发现本地和远程的区别
+
+
+使用rebase from 小赖
+http://wulfric.me/2014/03/git-team-cooperate/
+使得master更清晰~
