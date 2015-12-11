@@ -20,5 +20,11 @@ git push origin develop
 [github flow](http://book.haoduoshipin.com/gitbeijing/github_flow.html)
 
 ### 删除远程分支：
+```
 git push origin --delete <branchName>
-eg： git push origin --delet wws # 删除名为wws的分支
+```
+
+eg： 
+```
+git push origin --delet wws # 删除名为wws的分支
+```
